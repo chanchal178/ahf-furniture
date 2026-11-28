@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { Link } from "react-router-dom";
 
 export default function Footer() {
@@ -24,3 +25,36 @@ export default function Footer() {
     </footer>
   );
 }
+=======
+
+import { Link } from "react-router-dom";
+
+function Footer() {
+  return (
+    <footer className="footer">
+
+      <div>
+        <h2>AHF FURNITURE</h2>
+        <p>Quality. Craftsmanship. Trust.</p>
+      </div>
+
+      <div className="footer-links">
+
+        <Link to="/">Home</Link>
+        <Link to="/about">About Us</Link>
+        <Link to="/projects">Our Projects</Link>
+        <Link to="/contact">Contact Us</Link>
+
+      </div>
+
+      <p className="copyright">
+        © {new Date().getFullYear()} AHF Furniture.
+        All rights reserved.
+      </p>
+
+    </footer>
+  );
+}
+
+export default Footer;
+>>>>>>> 3ab5d83024020cb812286478a9e4688c5161c07c
