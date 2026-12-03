@@ -12,7 +12,6 @@ export default function App() {
   return (
     <BrowserRouter>
       <Navbar />
-
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
@@ -22,18 +21,9 @@ export default function App() {
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>
-
       <Footer />
-
-      <a
-        className="floating-whatsapp"
-        href="https://wa.me/919913014019"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="Chat with AHF Furniture on WhatsApp"
-      >
-        <span className="whatsapp-symbol">✆</span>
-        <span>Chat with us</span>
+      <a className="floating-whatsapp" href="https://wa.me/919913014019" target="_blank" rel="noreferrer" aria-label="Chat with AHF Furniture on WhatsApp">
+        <span className="whatsapp-symbol">✆</span><span>Chat with us</span>
       </a>
     </BrowserRouter>
   );
