@@ -18,6 +18,16 @@ import yogeshwar06 from "../assets/projects/yogeshwar-06.jpg";
 import yogeshwar07 from "../assets/projects/yogeshwar-07.jpg";
 import yogeshwar08 from "../assets/projects/yogeshwar-08.jpg";
 
+import tanishq01 from "../assets/projects/tanishq-01.jpg";
+import tanishq02 from "../assets/projects/tanishq-02.jpg";
+import tanishq03 from "../assets/projects/tanishq-03.jpg";
+import tanishq04 from "../assets/projects/tanishq-04.jpg";
+import tanishq05 from "../assets/projects/tanishq-05.jpg";
+import tanishq06 from "../assets/projects/tanishq-06.jpg";
+import tanishq07 from "../assets/projects/tanishq-07.jpg";
+import tanishq08 from "../assets/projects/tanishq-08.jpg";
+import tanishq09 from "../assets/projects/tanishq-09.jpg";
+
 const projects = {
   "mini-golf-arena-cafe": {
     title: "Mini Golf Arena & Cafe",
@@ -34,6 +44,14 @@ const projects = {
     description: "AHF Furniture provided customized furniture and interior solutions for this residential bungalow. The project includes thoughtfully designed TV units, beds, wardrobes, wall panelling, kitchen furniture, doors, washbasin and crockery units, dressing unit and temple.",
     work: ["TV unit", "Beds", "Wardrobes", "Wall panelling", "Kitchen furniture", "Doors", "Washbasin and crockery units", "Dressing unit", "Temple"],
     images: [yogeshwar01, yogeshwar02, yogeshwar03, yogeshwar04, yogeshwar05, yogeshwar06, yogeshwar07, yogeshwar08]
+  },
+  "tanishq-jewellers": {
+    title: "Tanishq Jewellers",
+    category: "Retail & Jewellery Showroom · Commercial Interiors",
+    location: "Ahmedabad",
+    description: "AHF Furniture completed custom furniture and interior work for a Tanishq jewellery showroom, including display counters, seating, decorative partitions, reception and wall detailing.",
+    work: ["Jewellery display counters", "Showroom seating", "Decorative partitions", "Reception and work counters", "Wall panelling and feature detailing", "Custom display fixtures"],
+    images: [tanishq01, tanishq02, tanishq03, tanishq04, tanishq05, tanishq06, tanishq07, tanishq08, tanishq09]
   }
 };
 

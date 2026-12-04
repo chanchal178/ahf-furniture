@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import miniGolf from "../assets/projects/mini-golf-3.jpeg";
 import bungalow from "../assets/projects/yogeshwar-01.jpg";
+import tanishq from "../assets/projects/tanishq-09.jpg";
 
 const projects = [
   {
@@ -18,6 +19,14 @@ const projects = [
     location: "6, Yogeshwar Society",
     image: bungalow,
     description: "Customized furniture and interior solutions for a residential bungalow."
+  },
+  {
+    id: "tanishq-jewellers",
+    title: "Tanishq Jewellers",
+    category: "Retail & Jewellery Showroom",
+    location: "Ahmedabad",
+    image: tanishq,
+    description: "Custom showroom furniture, display units, partitions and interior detailing for a jewellery retail space."
   }
 ];
 
@@ -26,7 +35,7 @@ export default function Projects() {
     <section className="section-wrap projects-page">
       <div className="projects-intro">
         <span>AHF FURNITURE PORTFOLIO</span>
-        <span>Selected work · 02 projects</span>
+        <span>Selected work · 03 projects</span>
       </div>
       <div className="section-heading">
         <div><p className="eyebrow">OUR WORK</p><h2>Spaces we've <em>helped shape.</em></h2></div>
